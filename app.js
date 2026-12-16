@@ -40,6 +40,11 @@
     return /^https?:\/\/\S+$/i.test(url || "") ? url : "";
   }
 
+  function siteDomain(site) {
+    if (site && site.domain) return String(site.domain);
+    try { return new URL(site.url).hostname.replace(/^www\./, ""); } catch (e) { return ""; }
+  }
+
   function sitesOf(post) {
     return (post.sites || []).filter(function (s) { return s && typeof s.url === "string"; });
   }
@@ -50,7 +55,7 @@
     var dom = state.domain.trim().toLowerCase();
     if (dom) {
       var hit = sitesOf(post).some(function (s) {
-        return ((s.domain || "") + "\n" + (s.url || "")).toLowerCase().indexOf(dom) !== -1;
+        return (siteDomain(s) + "\n" + (s.url || "")).toLowerCase().indexOf(dom) !== -1;
       });
       if (!hit) return false;
     }
@@ -164,7 +169,7 @@
     var seen = {};
     state.posts.forEach(function (post) {
       sitesOf(post).forEach(function (s) {
-        if (s.domain) seen[s.domain] = true;
+        if (siteDomain(s)) seen[siteDomain(s)] = true;
       });
     });
     list.textContent = "";
@@ -265,14 +270,14 @@
       } else {
         line.textContent = site.url || "";
       }
-      if (site.domain) {
+      if (siteDomain(site)) {
         var dom = el("button", "dombtn");
         dom.type = "button";
-        dom.textContent = site.domain;
+        dom.textContent = siteDomain(site);
         dom.style.marginLeft = "8px";
         dom.addEventListener("click", function () {
-          state.domain = site.domain;
-          document.getElementById("domain").value = site.domain;
+          state.domain = siteDomain(site);
+          document.getElementById("domain").value = siteDomain(site);
           render();
         });
         line.appendChild(dom);

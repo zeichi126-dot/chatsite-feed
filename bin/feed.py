@@ -4,27 +4,33 @@ import json
 from common import _atomic_write, feed_file, jst_iso
 from textutil import exclusion_reason, has_japanese, is_foreign
 
+# Flat, one post per line, like gofile-feed. Avatars, site descriptions and
+# domains are left out so the file stays small for automated readers.
 PUBLIC_KEYS = [
-    "id", "url", "handle", "name", "avatar", "posted_at", "lang", "kind",
-    "impressions", "likes", "reposts", "replies", "quotes", "bookmarks", "counted_at",
+    "id", "url", "handle", "name", "posted_at", "kind",
+    "impressions", "likes", "reposts", "replies", "quotes", "bookmarks",
     "text", "sites", "gone",
 ]
+
+PAGES_DATA_URL = "https://zeichi126-dot.github.io/chatsite-feed/data/chatsite-feed.json"
+RAW_DATA_URL = "https://raw.githubusercontent.com/zeichi126-dot/chatsite-feed/main/data/chatsite-feed.json"
+PAGE_URL = "https://zeichi126-dot.github.io/chatsite-feed/"
+# Above this size the feed is also split into data/parts/part-N.json.
+SPLIT_BYTES = 300 * 1024
+PART_POSTS = 150
 
 
 def public_post(p):
     q = {k: p.get(k) for k in PUBLIC_KEYS}
     q["gone"] = bool(p.get("gone"))
-    q["avatar"] = p.get("avatar") or None
     sites = []
     for s in p.get("sites") or []:
         if not isinstance(s, dict) or not s.get("url"):
             continue
         sites.append({
             "url": s.get("url"),
-            "domain": s.get("domain"),
             "label": s.get("label") or None,
             "title": s.get("title") or None,
-            "description": s.get("description") or None,
         })
     q["sites"] = sites
     q["kind"] = "multi" if len(sites) >= 2 else "single"
@@ -105,4 +111,60 @@ def build_feed(st, posts, seen, now, cfg):
         out = out[:-cut]
         text = render(gen, out)
     _atomic_write(feed_file(), text)
+    write_status_and_parts(gen, out, text)
     return len(out), len(text.encode("utf-8"))
+
+
+def parts_dir():
+    import os
+    from common import root_dir
+    return os.path.join(root_dir(), "data", "parts")
+
+
+def status_file():
+    import os
+    from common import root_dir
+    return os.path.join(root_dir(), "status.json")
+
+
+def write_status_and_parts(generated_at, posts_list, text):
+    """Write status.json (and split part files when the feed is over ~300KB)."""
+    import glob
+    import os
+    size = len(text.encode("utf-8"))
+    pdir = parts_dir()
+    parts = []
+    if size > SPLIT_BYTES:
+        os.makedirs(pdir, exist_ok=True)
+        chunks = [posts_list[i:i + PART_POSTS] for i in range(0, len(posts_list), PART_POSTS)] or [[]]
+        for n, chunk in enumerate(chunks, 1):
+            name = "part-%d.json" % n
+            body = render(generated_at, chunk)
+            body = body.replace('"posts": [', '"part": %d,\n"parts": %d,\n"posts": [' % (n, len(chunks)), 1)
+            _atomic_write(os.path.join(pdir, name), body)
+            parts.append({
+                "pages": PAGES_DATA_URL.replace("data/chatsite-feed.json", "data/parts/" + name),
+                "raw": RAW_DATA_URL.replace("data/chatsite-feed.json", "data/parts/" + name),
+            })
+        keep = {"part-%d.json" % n for n in range(1, len(chunks) + 1)}
+    else:
+        keep = set()
+    for old in glob.glob(os.path.join(pdir, "part-*.json")):
+        if os.path.basename(old) not in keep:
+            os.remove(old)
+    if os.path.isdir(pdir) and not os.listdir(pdir):
+        os.rmdir(pdir)
+    single = sum(1 for p in posts_list if p.get("kind") == "single")
+    multi = sum(1 for p in posts_list if p.get("kind") == "multi")
+    status = {
+        "generatedAt": generated_at,
+        "count": len(posts_list),
+        "singleCount": single,
+        "multiCount": multi,
+        "bytes": size,
+        "dataUrl": PAGES_DATA_URL,
+        "rawDataUrl": RAW_DATA_URL,
+        "pageUrl": PAGE_URL,
+        "parts": parts,
+    }
+    _atomic_write(status_file(), json.dumps(status, ensure_ascii=False, indent=1) + "\n")

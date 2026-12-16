@@ -118,7 +118,7 @@ class IngestPlanTest(unittest.TestCase):
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     def test_first_seed_plan_is_lookup_batches(self):
-        shutil.copy(os.path.join(ROOT, "state", "backfill.json"), os.path.join(self.tmp, "state", "backfill.json"))
+        shutil.copy(os.path.join(ROOT, "state", "seed-ids.json"), os.path.join(self.tmp, "state", "backfill.json"))
         import plan
         buf = io.StringIO()
         sys.argv = ["plan.py", "--new-run"]
@@ -170,10 +170,10 @@ class IngestPlanTest(unittest.TestCase):
         self.assertEqual(single["kind"], "single")
         self.assertEqual(single["handle"], "Am4app")
         self.assertEqual(single["impressions"], 15500000)
-        self.assertEqual(single["avatar"], "https://pbs.twimg.com/profile_images/am4.jpg")
+        self.assertNotIn("avatar", single)
         self.assertEqual(single["sites"][0]["url"], "https://chat.am4.app")
         self.assertEqual(single["sites"][0]["title"], "AM4 chat")
-        self.assertEqual(single["sites"][0]["description"], "かわいいランダムチャット")
+        self.assertEqual(set(single["sites"][0]), {"url", "label", "title"})
         self.assertIn("ランダムチャット", single["text"])
         self.assertEqual(multi["kind"], "multi")
         self.assertEqual(len(multi["sites"]), 5)

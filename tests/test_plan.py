@@ -136,7 +136,7 @@ class PlanBudgetTest(unittest.TestCase):
         self.assertLessEqual(len(calls), c["budget"]["max_calls_per_round"])
 
     def test_seed_file_is_post_ids_only(self):
-        ids = open(os.path.join(ROOT, "state", "backfill.json"), encoding="utf-8").read()
+        ids = open(os.path.join(ROOT, "state", "seed-ids.json"), encoding="utf-8").read()
         self.assertNotIn("http", ids)
         self.assertIn("2130924287506997420", ids)
         self.assertIn("2132922313863836102", ids)
