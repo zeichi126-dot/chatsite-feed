@@ -10,7 +10,7 @@ python3 bin/muse.py
 python3 bin/validate.py
 # index.html is committed only for its regenerated MUSE-DATA block; the viewer
 # markup, styles.css and app.js are otherwise left as they are.
-git add data state status.json index.html muse.txt muse.html muse
+git add data state status.json index.html muse.txt muse.html; if [ -d muse ]; then git add muse; fi
 if git diff --cached --quiet; then
   echo "nothing changed; not committing"
   exit 0
