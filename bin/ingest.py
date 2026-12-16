@@ -206,8 +206,50 @@ def consider(st, posts, seen, post, users, now, cfg, source):
     return "feed"
 
 
-def _maybe_queue(st, post, now, cfg, action):
-    """A keyword post whose links did not expand can be hydrated later, in a batch."""
+URL_LIKE_RE = re.compile(r"https?://|t\.co/|(?:[a-z0-9-]+\.)+(?:com|net|org|dev|app|io|wiki|link|sh|jp|me|info|xyz|site|live|cc|pics|social|co)(?:/|\b)", re.I)
+
+
+def links_unreadable(post):
+    """True when X returned the post without its link entities (connector gap).
+
+    Such a post still shows t.co links in its text, but nothing says where they go.
+    """
+    if not isinstance(post, dict):
+        return False
+    if isinstance(post.get("entities"), dict):
+        return False
+    note = post.get("note_post") or post.get("note_tweet")
+    if isinstance(note, dict) and isinstance(note.get("entities"), dict):
+        return False
+    text = (post.get("text") or "") + "\n" + ((note or {}).get("text") or "" if isinstance(note, dict) else "")
+    return bool(URL_LIKE_RE.search(text))
+
+
+def _queue(st, pid, now, force=False):
+    entry = st.setdefault("pending", {}).setdefault(pid, {"first_seen": int(now.timestamp()), "tries": 0})
+    if force:
+        entry["force"] = True
+    return entry
+
+
+def _maybe_queue(st, post, now, cfg, action, source="search", query_key=None):
+    """Queue a post for get_posts_by_ids when its links could not be read.
+
+    - Search result without link entities: always queued, whatever the text says,
+      as long as it is Japanese and shows a link (every post from a url:/domain
+      query counts). Looked up in the next plan round of the same run.
+    - Otherwise a keyword post whose links did not expand is hydrated later, in a batch.
+    """
+    pid = str(post.get("id"))
+    if source == "search" and action in ("no-site", "off-topic", "foreign") and links_unreadable(post):
+        from textutil import display_text, has_japanese, is_retweet
+        if is_retweet(post):
+            return
+        text = display_text(post)
+        jp = has_japanese(text) or str(post.get("lang") or "") == "ja"
+        if jp or (query_key and "domain" in str(query_key)):
+            _queue(st, pid, now, force=True)
+        return
     if action != "no-site":
         return
     from textutil import display_text, topic_hit
@@ -216,8 +258,7 @@ def _maybe_queue(st, post, now, cfg, action):
         return
     if "http" not in text and "t.co" not in text:
         return
-    pid = str(post.get("id"))
-    st.setdefault("pending", {}).setdefault(pid, {"first_seen": int(now.timestamp()), "tries": 0})
+    _queue(st, pid, now)
 
 
 def _newest_id(ids, meta):
@@ -263,7 +304,7 @@ def absorb_search(st, posts, seen, obj, now, cfg, spec, run):
         counts[action] = counts.get(action, 0) + 1
         if action == "feed" and str(p.get("id")) not in before:
             run["new_posts"] = int(run.get("new_posts") or 0) + 1
-        _maybe_queue(st, p, now, cfg, action)
+        _maybe_queue(st, p, now, cfg, action, "search", key)
     meta = obj.get("meta") if isinstance(obj.get("meta"), dict) else {}
     newest = _newest_id(ids, meta)
     _bump_water(q, newest)
@@ -325,10 +366,22 @@ def absorb_lookup(st, posts, seen, obj, now, cfg, spec, run):
             continue
         pid = str(p["id"])
         found.add(pid)
-        action = consider(st, posts, seen, attach_quoted(p, obj), users, now, cfg, source)
+        full = attach_quoted(p, obj)
+        was_pending = dict((st.get("pending") or {}).get(pid) or {})
+        action = consider(st, posts, seen, full, users, now, cfg, source)
         if action == "feed" and pid not in before_posts:
             run["new_posts"] = int(run.get("new_posts") or 0) + 1
-        _maybe_queue(st, p, now, cfg, action)
+        if source == "hydrate" and was_pending.get("force") and action != "feed" and links_unreadable(full):
+            # The by-id lookup also came back without link entities: not confirmed yet.
+            tries = int(was_pending.get("tries") or 0) + 1
+            if tries < 3:
+                entry = _queue(st, pid, now, force=True)
+                entry["tries"] = tries
+                entry["first_seen"] = was_pending.get("first_seen", entry["first_seen"])
+            else:
+                seen[pid] = "unresolved"
+            continue
+        _maybe_queue(st, p, now, cfg, action, source)
     asked = [str(i) for i in (spec.get("ids") or [])]
     for rid in _error_ids(obj):
         if rid in found:

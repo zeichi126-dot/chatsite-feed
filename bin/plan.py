@@ -214,7 +214,8 @@ def make_plan(st, posts, seen, now, cfg):
         waited_h = max(0.0, (now.timestamp() - oldest) / 3600.0)
         allow_short = waited_h >= float(cfg["partial_batch_max_wait_hours"])
         batch = cfg["batch_size"]
-        if len(pend) >= batch or allow_short:
+        forced = any((st["pending"][i] or {}).get("force") for i in pend)
+        if len(pend) >= batch or allow_short or forced:
             chunk = pend[:batch]
             add("hydrate", "get_posts_by_ids", dict({"ids": [str(i) for i in chunk]}, **COMMON_ARGS),
                 ids=[str(i) for i in chunk])

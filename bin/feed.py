@@ -112,6 +112,9 @@ def build_feed(st, posts, seen, now, cfg):
         text = render(gen, out)
     _atomic_write(feed_file(), text)
     write_status_and_parts(gen, out, text)
+    # No-JS copies for automated readers (index.html MUSE-DATA block, muse.txt, muse.html).
+    import muse
+    muse.status_update(muse.generate())
     return len(out), len(text.encode("utf-8"))
 
 

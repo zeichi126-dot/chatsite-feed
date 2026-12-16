@@ -38,6 +38,7 @@ class OutputTest(unittest.TestCase):
         os.makedirs(os.path.join(self.tmp, "state"))
         os.makedirs(os.path.join(self.tmp, "data"))
         shutil.copy(os.path.join(ROOT, "config.json"), os.path.join(self.tmp, "config.json"))
+        shutil.copy(os.path.join(ROOT, "index.html"), os.path.join(self.tmp, "index.html"))
 
     def tearDown(self):
         if self.prev is None:

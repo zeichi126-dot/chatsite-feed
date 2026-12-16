@@ -102,6 +102,90 @@ def check_status(size, feed, posts):
     return errs
 
 
+def check_muse(feed):
+    """index.html MUSE-DATA block, muse.txt, muse.html and status.json Muse URLs match the feed."""
+    import os
+    from common import root_dir
+    import muse
+    errs = []
+    root = root_dir()
+    # Before the first publish with Muse output there is nothing to check.
+    if not os.path.exists(os.path.join(root, "muse.txt")) and not os.path.exists(os.path.join(root, "index.html")):
+        return []
+    posts = feed.get("posts") or []
+    top = posts[:muse.INDEX_TOP]
+
+    def ids_in(text):
+        return re.findall(r'<article class="muse-post" id="muse-(\d+)">', text)
+
+    try:
+        page = open(os.path.join(root, "index.html"), encoding="utf-8").read()
+    except OSError as e:
+        return ["index.html missing: %s" % e]
+    if page.count(muse.START) != 1 or page.count(muse.END) != 1:
+        errs.append("index.html must contain exactly one MUSE-DATA:START/END marker pair")
+    else:
+        block = page[page.index(muse.START):page.index(muse.END)]
+        if ids_in(block) != [p["id"] for p in top]:
+            errs.append("index.html MUSE-DATA block does not list the top posts in feed order")
+        if muse.header_line(feed, len(top)) not in html_unescape(block):
+            errs.append("index.html MUSE-DATA header is stale")
+        if 'getElementById("muse-data").style.display="none"' not in block:
+            errs.append("index.html MUSE-DATA block is not hidden when JS runs")
+    try:
+        txt = open(os.path.join(root, "muse.txt"), encoding="utf-8").read()
+    except (OSError, UnicodeError) as e:
+        txt = None
+        errs.append("muse.txt missing or not UTF-8: %s" % e)
+    if txt is not None:
+        ranks = re.findall(r"^#(\d+) \[", txt, re.M)
+        if ranks != [str(i) for i in range(1, len(posts) + 1)]:
+            errs.append("muse.txt does not list every post in feed order")
+        if not txt.startswith(muse.header_line(feed)):
+            errs.append("muse.txt header is stale")
+        for p in posts:
+            if (p.get("text") or "") not in txt:
+                errs.append("muse.txt is missing text of post %s" % p.get("id"))
+                break
+    try:
+        mh = open(os.path.join(root, "muse.html"), encoding="utf-8").read()
+    except OSError as e:
+        mh = None
+        errs.append("muse.html missing: %s" % e)
+    if mh is not None:
+        if ids_in(mh) != [p["id"] for p in posts]:
+            errs.append("muse.html does not list every post in feed order")
+        if re.search(r"<script\b", mh, re.I):
+            errs.append("muse.html must not contain scripts")
+        if muse.header_line(feed) not in html_unescape(mh):
+            errs.append("muse.html header is stale")
+    try:
+        st = json.load(open(os.path.join(root, "status.json"), encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        st = {}
+    for k, v in muse.MUSE_URLS.items():
+        if st.get(k) != v:
+            errs.append("status.json %s wrong" % k)
+    parts = st.get("museParts")
+    if not isinstance(parts, list):
+        errs.append("status.json museParts must be a list")
+    else:
+        big = txt is not None and len(txt.encode("utf-8")) > muse.SPLIT_BYTES
+        if big and not parts:
+            errs.append("muse.txt is over 300 KB but has no muse parts")
+        if not big and parts:
+            errs.append("muse.txt is under 300 KB but status.json lists muse parts")
+        for n, part in enumerate(parts, 1):
+            if not os.path.exists(os.path.join(muse.muse_parts_dir(), "part-%d.txt" % n)):
+                errs.append("muse/part-%d.txt missing" % n)
+    return errs
+
+
+def html_unescape(s):
+    import html
+    return html.unescape(s)
+
+
 def main(path=None):
     path = path or feed_file()
     cfg = load_config()
@@ -202,6 +286,8 @@ def main(path=None):
                 break
     errs.extend(check_lines(text, posts))
     errs.extend(check_status(len(raw), d, posts))
+    if path == feed_file() or os.path.abspath(path) == os.path.abspath(feed_file()):
+        errs.extend(check_muse(d))
     for x in errs[:40]:
         print("INVALID:", x)
     if errs:

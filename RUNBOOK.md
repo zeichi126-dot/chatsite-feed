@@ -67,7 +67,7 @@ cd /workspace/chatsite-feed && python3 bin/ingest.py --publish-if-done C1=<path>
 
 ## うまくいかないとき
 
-- 途中で止まった回の終わりには `bash bin/publish.sh` を単体で実行する。フィードの `generated_at` を更新し、検証し、`data` と `state` だけを push する。`index.html` などの閲覧ページは触らない。X は呼ばない。
+- 途中で止まった回の終わりには `bash bin/publish.sh` を単体で実行する。フィードの `generated_at` を更新し、検証し、`data` と `state` だけを push する。`index.html` の `<!-- MUSE-DATA:START -->` 〜 `END` のブロックと `muse.txt` / `muse.html` は作り直して一緒に push する（閲覧ページの見た目は変えない）。X は呼ばない。
 - `python3 bin/validate.py` が仕様を調べる（問題があると終了コード 1）。
 - 結果ファイルに「X reads left」の行が無いときは、ingest に `--reads-left=<分の残り>/<今日の残り>` を足してよい（任意）。
 - `reads_left_minute` が 0 なら、計画は `wait_seconds: 60` を出す。60 秒待って `python3 bin/plan.py`（`--new-run` なし）。
@@ -81,6 +81,9 @@ cd /workspace/chatsite-feed && python3 bin/ingest.py --publish-if-done C1=<path>
 - `bin/ingest.py`: 結果ファイルを読む（切れているときは `Full text:` の先を読む。ファイル内の JSON が複数でも、X の応答らしいものだけマージする）。予算と「X reads left」の行を数える。外部サイトが 1 つなら `single`、2 つ以上なら `multi`。ラベルと OGP の title / description をリンクに付ける。日本語が無い投稿、未成年・盗撮・`07`・高校の語句、話題が違う投稿は本文を残さない。普通のリポストは捨て、引用の URL は数える。`data/chatsite-feed.json` を全体書き直す。
 - 状態: `state/state.json`（クエリと水位、予算、実行）、`state/posts.json`（フィード）、`state/seen.json`（処理した id と捨てた理由）、`state/backfill.json`（未取得の id）、`state/plan.json`（このラウンドの call_id）。
 
-閲覧ページはリポジトリ直下の `index.html` です。`bin/publish.sh` は `git add data state` だけなので、このファイルは更新で上書きされません。
+閲覧ページはリポジトリ直下の `index.html` です。`bin/publish.sh` は `data`、`state`、`status.json`、`muse.txt`、`muse.html`、`muse/`、それに `index.html` の MUSE-DATA ブロックを push します。閲覧ページの見た目（マークアップ、`styles.css`、`app.js`）は変えません。
+
+- **リンク情報が欠けた検索結果の自動救済**: 検索結果の投稿に `entities`（リンク情報）が付いてこないことがあります。その投稿が日本語で、本文に t.co などのリンクらしい文字列がある場合、またはドメイン（`url:`）検索から来た場合は、本文が話題の語句に合うかどうかに関係なく `pending` に入ります。次の計画ラウンド（同じ回の中）で `get_posts_by_ids` により 25 件ずつ引き直し、その結果で外部サイトが無いと確かめられたときだけ `no-site` にします。引き直しでもリンク情報が欠けていたら、最大 3 回まで残します。呼び出しは既存の 1 回あたり・1 日あたりの上限の中で数えます。
+- **JavaScript を動かさない読み手向けの出力**: `bin/muse.py`（`publish.sh` と、フィードを書き直すたびに実行）が、`index.html` の MUSE-DATA ブロック（上位 300 件、JS が動くと非表示）、`muse.txt`、`muse.html`（全件、JS なし）を作ります。`muse.txt` が約 300KB を超えたら `muse/part-N.txt` にも分けます。URL は `status.json` に載ります。`bin/validate.py` がこれらを検査します。
 
 設定の意味と、読み取りを削っている理由は [README.md](README.md) にある。
