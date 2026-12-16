@@ -1,18 +1,18 @@
 {
  "budget": {
   "history": {},
-  "observed_at": null,
-  "reads_left_minute": null,
-  "reads_left_today": null,
-  "used": 0,
-  "utc_day": null
+  "observed_at": "2026-12-17T04:08:25+09:00",
+  "reads_left_minute": 29,
+  "reads_left_today": 254,
+  "used": 15,
+  "utc_day": "2026-12-16"
  },
  "errors": [],
  "excluded_counts": {
   "foreign": 0,
-  "minor": 0,
-  "no-site": 0,
-  "off-topic": 0,
+  "minor": 1,
+  "no-site": 45,
+  "off-topic": 1,
   "phrase": 0,
   "retweet": 0,
   "voyeur": 0
@@ -20,21 +20,45 @@
  "pending": {},
  "queries": {
   "domains": {
-   "backlog": null,
+   "backlog": {
+    "oldest_at": "2026-12-16T18:54:16+09:00",
+    "since_id": null,
+    "start_time": "2026-12-13T19:05:45Z",
+    "token": "b26v89c19zqg8o3juzrwdcu0tp4misku4o8m5brnrgwvx"
+   },
    "cursor": null,
-   "high_water": null,
-   "last_forward_at": null,
+   "high_water": "2133274508589252674",
+   "last_forward_at": "2026-12-17T04:06:01+09:00",
    "query": "(url:twing.wiki OR url:yarimoku.app OR url:workers.dev OR url:pages.dev OR url:surge.sh OR url:momentary.link OR url:to-link.click OR url:setlog.cc OR url:setlog.pics OR url:chat.am4.app OR url:twostrangers.social OR url:sq-link.com OR url:neocities.org OR url:chat.twimg.co.jp OR url:pengu.info) (チャット OR 見せ合い OR マッチ OR 通話 OR ランダム) has:links -is:retweet"
   },
   "keywords": {
-   "backlog": null,
+   "backlog": {
+    "oldest_at": "2026-12-17T01:45:52+09:00",
+    "since_id": null,
+    "start_time": "2026-12-13T19:05:45Z",
+    "token": "b26v89c19zqg8o3juzrwdez1ibvgfsw10lcxwblgfkbjx"
+   },
    "cursor": null,
-   "high_water": null,
-   "last_forward_at": null,
+   "high_water": "2133276446277959735",
+   "last_forward_at": "2026-12-17T04:06:01+09:00",
    "query": "(ランダムチャット OR 見せ合い OR \"匿名チャット\" OR \"ひそひそチャット\" OR \"ランダム通話\" OR \"やりモク\" OR \"ヤリもく\" OR \"むっつり\" OR \"1対1\" OR \"ランダムマッチ\") has:links -is:retweet"
   }
  },
- "run": null,
+ "run": {
+  "allowance": 40,
+  "closed": true,
+  "forwarded": [
+   "domains",
+   "keywords"
+  ],
+  "id": "20261216T190506Z-f42d61",
+  "new_posts": 254,
+  "pages": 6,
+  "round": 5,
+  "search_new": 133,
+  "started_at": "2026-12-17T04:05:06+09:00",
+  "used": 15
+ },
  "stats": {
   "runs": []
  },
