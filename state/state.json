@@ -1,0 +1,42 @@
+{
+ "budget": {
+  "history": {},
+  "observed_at": null,
+  "reads_left_minute": null,
+  "reads_left_today": null,
+  "used": 0,
+  "utc_day": null
+ },
+ "errors": [],
+ "excluded_counts": {
+  "foreign": 0,
+  "minor": 0,
+  "no-site": 0,
+  "off-topic": 0,
+  "phrase": 0,
+  "retweet": 0,
+  "voyeur": 0
+ },
+ "pending": {},
+ "queries": {
+  "domains": {
+   "backlog": null,
+   "cursor": null,
+   "high_water": null,
+   "last_forward_at": null,
+   "query": "(url:twing.wiki OR url:yarimoku.app OR url:workers.dev OR url:pages.dev OR url:surge.sh OR url:momentary.link OR url:to-link.click OR url:setlog.cc OR url:setlog.pics OR url:chat.am4.app OR url:twostrangers.social OR url:sq-link.com OR url:neocities.org OR url:chat.twimg.co.jp OR url:pengu.info) (チャット OR 見せ合い OR マッチ OR 通話 OR ランダム) has:links -is:retweet"
+  },
+  "keywords": {
+   "backlog": null,
+   "cursor": null,
+   "high_water": null,
+   "last_forward_at": null,
+   "query": "(ランダムチャット OR 見せ合い OR \"匿名チャット\" OR \"ひそひそチャット\" OR \"ランダム通話\" OR \"やりモク\" OR \"ヤリもく\" OR \"むっつり\" OR \"1対1\" OR \"ランダムマッチ\") has:links -is:retweet"
+  }
+ },
+ "run": null,
+ "stats": {
+  "runs": []
+ },
+ "version": 1
+}
