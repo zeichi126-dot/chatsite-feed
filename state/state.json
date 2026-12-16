@@ -45,22 +45,27 @@
   }
  },
  "run": {
-  "allowance": 40,
+  "allowance": 0,
   "closed": true,
-  "forwarded": [
-   "domains",
-   "keywords"
-  ],
-  "id": "20261216T190506Z-f42d61",
-  "new_posts": 254,
-  "pages": 6,
-  "round": 5,
-  "search_new": 133,
-  "started_at": "2026-12-17T04:05:06+09:00",
-  "used": 15
+  "forwarded": [],
+  "id": "20261216T211203Z-73e80f",
+  "new_posts": 0,
+  "pages": 0,
+  "round": 0,
+  "search_new": 0,
+  "started_at": "2026-12-17T06:12:03+09:00",
+  "used": 0
  },
  "stats": {
-  "runs": []
+  "runs": [
+   {
+    "id": "20261216T211203Z-73e80f",
+    "new_posts": 0,
+    "search_new": 0,
+    "started_at": "2026-12-17T06:12:03+09:00",
+    "used": 0
+   }
+  ]
  },
  "version": 1
 }
