@@ -11,7 +11,7 @@
   "observed_at": "2026-12-18T12:04:34+09:00",
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 12,
+  "used": 18,
   "utc_day": "2026-12-22"
  },
  "errors": [
@@ -22,8 +22,8 @@
  ],
  "excluded_counts": {
   "foreign": 27,
-  "minor": 21,
-  "no-site": 1757,
+  "minor": 22,
+  "no-site": 1778,
   "off-topic": 1,
   "phrase": 0,
   "retweet": 0,
@@ -39,15 +39,15 @@
    "tries": 0
   },
   "2133217940963213701": {
-   "first_seen": 1797790136,
+   "first_seen": 1797919739,
    "tries": 0
   },
   "2133218952457433418": {
-   "first_seen": 1797790136,
+   "first_seen": 1797919739,
    "tries": 0
   },
   "2133221660291665995": {
-   "first_seen": 1797790136,
+   "first_seen": 1797919739,
    "tries": 0
   },
   "2133226729795912154": {
@@ -55,7 +55,7 @@
    "tries": 0
   },
   "2133238511490973877": {
-   "first_seen": 1797790136,
+   "first_seen": 1797919739,
    "tries": 0
   },
   "2133325053106516310": {
@@ -83,7 +83,7 @@
    "tries": 0
   },
   "2133375424688472184": {
-   "first_seen": 1797800561,
+   "first_seen": 1797919739,
    "tries": 0
   },
   "2133375470586708304": {
@@ -103,7 +103,7 @@
    "tries": 0
   },
   "2133392346163364013": {
-   "first_seen": 1797800561,
+   "first_seen": 1797919739,
    "tries": 0
   },
   "2133472767144300666": {
@@ -115,11 +115,11 @@
    "tries": 0
   },
   "2133574055924248969": {
-   "first_seen": 1797800561,
+   "first_seen": 1797919739,
    "tries": 0
   },
   "2133580414501667041": {
-   "first_seen": 1797800561,
+   "first_seen": 1797919739,
    "tries": 0
   },
   "2133585738059145594": {
@@ -151,19 +151,19 @@
    "tries": 0
   },
   "2133788189236371514": {
-   "first_seen": 1797800561,
+   "first_seen": 1797919739,
    "tries": 0
   },
   "2133798238511833358": {
-   "first_seen": 1797800561,
+   "first_seen": 1797919739,
    "tries": 0
   },
   "2133802693714166124": {
-   "first_seen": 1797800561,
+   "first_seen": 1797919745,
    "tries": 0
   },
   "2133805779677520342": {
-   "first_seen": 1797800561,
+   "first_seen": 1797919745,
    "tries": 0
   },
   "2133886899140132958": {
@@ -213,10 +213,6 @@
   "2133973952490045832": {
    "first_seen": 1797844287,
    "tries": 0
-  },
-  "2133995088938455105": {
-   "first_seen": 1797790136,
-   "tries": 1
   },
   "2134003810838491306": {
    "first_seen": 1797822478,
@@ -350,79 +346,18 @@
    "first_seen": 1797887266,
    "tries": 0
   },
-  "2134657375575724170": {
-   "first_seen": 1797779466,
-   "force": true,
-   "tries": 2
-  },
-  "2134657522518950330": {
-   "first_seen": 1797779466,
-   "force": true,
-   "tries": 2
-  },
-  "2134657649719533785": {
-   "first_seen": 1797779466,
-   "force": true,
-   "tries": 2
-  },
-  "2134657728014635473": {
-   "first_seen": 1797779466,
-   "force": true,
-   "tries": 2
-  },
-  "2134658027148201992": {
-   "first_seen": 1797779466,
-   "force": true,
-   "tries": 1
-  },
-  "2134707722222436812": {
-   "first_seen": 1797790130,
-   "force": true,
-   "tries": 1
-  },
-  "2134708602388852772": {
-   "first_seen": 1797790130,
-   "force": true,
-   "tries": 1
-  },
   "2134710237727019251": {
    "first_seen": 1797908875,
    "tries": 0
   },
   "2134711747969970588": {
-   "first_seen": 1797790130,
-   "force": true,
+   "first_seen": 1797919739,
    "tries": 0
   },
   "2134711810573967535": {
    "first_seen": 1797790130,
    "force": true,
-   "tries": 0
-  },
-  "2134711971668963511": {
-   "first_seen": 1797790130,
-   "force": true,
-   "tries": 0
-  },
-  "2134711983245066552": {
-   "first_seen": 1797790130,
-   "force": true,
-   "tries": 0
-  },
-  "2134712055743885375": {
-   "first_seen": 1797790130,
-   "force": true,
-   "tries": 0
-  },
-  "2134712377597997359": {
-   "first_seen": 1797790130,
-   "force": true,
-   "tries": 0
-  },
-  "2134712422065955148": {
-   "first_seen": 1797790130,
-   "force": true,
-   "tries": 0
+   "tries": 2
   },
   "2134719169962844657": {
    "first_seen": 1797887272,
@@ -436,95 +371,25 @@
    "first_seen": 1797898124,
    "tries": 1
   },
-  "2134743038429737358": {
-   "first_seen": 1797800561,
-   "force": true,
-   "tries": 0
-  },
-  "2134743392609579324": {
-   "first_seen": 1797800561,
-   "force": true,
-   "tries": 0
-  },
-  "2134743892134379738": {
-   "first_seen": 1797800561,
-   "force": true,
-   "tries": 0
-  },
   "2134744133671804972": {
    "first_seen": 1797800561,
    "force": true,
-   "tries": 0
-  },
-  "2134744238395121713": {
-   "first_seen": 1797800561,
-   "force": true,
-   "tries": 0
-  },
-  "2134745731076407393": {
-   "first_seen": 1797800561,
-   "force": true,
-   "tries": 0
-  },
-  "2134747980901277707": {
-   "first_seen": 1797800561,
-   "force": true,
-   "tries": 0
-  },
-  "2134748011750105130": {
-   "first_seen": 1797800561,
-   "force": true,
-   "tries": 0
+   "tries": 1
   },
   "2134748477649232170": {
    "first_seen": 1797800561,
    "force": true,
-   "tries": 0
-  },
-  "2134749003573240132": {
-   "first_seen": 1797800561,
-   "force": true,
-   "tries": 0
-  },
-  "2134750511740162331": {
-   "first_seen": 1797800561,
-   "force": true,
-   "tries": 0
-  },
-  "2134752256839065841": {
-   "first_seen": 1797800561,
-   "force": true,
-   "tries": 0
+   "tries": 1
   },
   "2134755063918928348": {
    "first_seen": 1797800561,
    "force": true,
-   "tries": 0
-  },
-  "2134755532154212405": {
-   "first_seen": 1797800561,
-   "force": true,
-   "tries": 0
-  },
-  "2134755711456624727": {
-   "first_seen": 1797800561,
-   "force": true,
-   "tries": 0
-  },
-  "2134755738761454029": {
-   "first_seen": 1797800561,
-   "force": true,
-   "tries": 0
-  },
-  "2134755933075190190": {
-   "first_seen": 1797800561,
-   "force": true,
-   "tries": 0
+   "tries": 1
   },
   "2134756180287500778": {
    "first_seen": 1797800561,
    "force": true,
-   "tries": 0
+   "tries": 1
   },
   "2134756257211060308": {
    "first_seen": 1797800561,
@@ -864,6 +729,10 @@
    "first_seen": 1797811822,
    "force": true,
    "tries": 0
+  },
+  "2134792887376453946": {
+   "first_seen": 1797919739,
+   "tries": 1
   },
   "2134802850329071895": {
    "first_seen": 1797811816,
@@ -1287,6 +1156,10 @@
   },
   "2134962978386518294": {
    "first_seen": 1797887272,
+   "tries": 1
+  },
+  "2134967053127913543": {
+   "first_seen": 1797919739,
    "tries": 1
   },
   "2134979466774659144": {
@@ -2019,21 +1892,125 @@
    "first_seen": 1797908875,
    "force": true,
    "tries": 0
+  },
+  "2135241284776509703": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135241454129946842": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135241476053598538": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135241664361119979": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135241708250231188": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135241842744582171": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135242246769475763": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135242465468883394": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135242548423840049": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135242571979059708": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135242950196232383": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135244039351881728": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135244436452114876": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135244566743912624": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135245428476215379": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135245950427996494": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135247079756972321": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135248299498369465": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135248415680536951": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135248465349472513": {
+   "first_seen": 1797919745,
+   "force": true,
+   "tries": 0
+  },
+  "2135252322666287340": {
+   "first_seen": 1797919739,
+   "tries": 0
   }
  },
  "queries": {
   "domains": {
    "backlog": null,
    "cursor": null,
-   "high_water": "2135210576599302530",
-   "last_forward_at": "2026-12-22T12:07:55+09:00",
+   "high_water": "2135255475633750082",
+   "last_forward_at": "2026-12-22T15:08:59+09:00",
    "query": "(url:twing.wiki OR url:yarimoku.app OR url:workers.dev OR url:pages.dev OR url:surge.sh OR url:momentary.link OR url:to-link.click OR url:setlog.cc OR url:setlog.pics OR url:chat.am4.app OR url:twostrangers.social OR url:sq-link.com OR url:neocities.org OR url:chat.twimg.co.jp OR url:pengu.info) (チャット OR 見せ合い OR マッチ OR 通話 OR ランダム) has:links -is:retweet"
   },
   "keywords": {
    "backlog": null,
    "cursor": null,
-   "high_water": "2135165116702429475",
-   "last_forward_at": "2026-12-22T09:08:44+09:00",
+   "high_water": "2135256167236649290",
+   "last_forward_at": "2026-12-22T15:08:59+09:00",
    "query": "(ランダムチャット OR 見せ合い OR \"匿名チャット\" OR \"ひそひそチャット\" OR \"ランダム通話\" OR \"やりモク\" OR \"ヤリもく\" OR \"むっつり\" OR \"1対1\" OR \"ランダムマッチ\") has:links -is:retweet"
   }
  },
@@ -2041,14 +2018,15 @@
   "allowance": 6,
   "closed": true,
   "forwarded": [
+   "keywords",
    "domains"
   ],
-  "id": "20261222T030742Z-d94343",
-  "new_posts": 37,
-  "pages": 4,
+  "id": "20261222T060848Z-4e3d1c",
+  "new_posts": 60,
+  "pages": 3,
   "round": 2,
-  "search_new": 73,
-  "started_at": "2026-12-22T12:07:42+09:00",
+  "search_new": 68,
+  "started_at": "2026-12-22T15:08:48+09:00",
   "used": 6
  },
  "stats": {
@@ -2359,6 +2337,13 @@
     "new_posts": 37,
     "search_new": 73,
     "started_at": "2026-12-22T12:07:42+09:00",
+    "used": 6
+   },
+   {
+    "id": "20261222T060848Z-4e3d1c",
+    "new_posts": 60,
+    "search_new": 68,
+    "started_at": "2026-12-22T15:08:48+09:00",
     "used": 6
    }
   ]
