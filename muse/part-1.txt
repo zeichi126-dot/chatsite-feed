@@ -1,4 +1,4 @@
-チャットサイト紹介 一覧 part 1/19 更新 2026-12-24 18:07 JST
+チャットサイト紹介 一覧 part 1/19 更新 2026-12-24 21:02 JST
 
 #1 [まとめ] @penguin_expo（ペンギン@expo2027） 2026-12-10 06:29 JST
 インプレッション 120,158,840 / いいね 165,454 / リポスト 0 / ブックマーク 227,421
@@ -77,7 +77,18 @@ https://mana11-futari-chat.pages.dev https://twitter.com/penguin_expo/status/213
 サイト（1）:
 - イコノイジョイランダムチャット🩷💎👑 https://ikonoi-joy-chat.ponta-game.workers.dev
 
-#7 [1サイト] @2525mochi_mochi（限界₺ƾ） 2026-12-20 18:50 JST
+#7 [1サイト] @PaulSmi9578539（かめた） 2026-12-23 09:55 JST
+インプレッション 904,159 / いいね 1,141 / リポスト 0 / ブックマーク 2,048
+ポスト: https://x.com/PaulSmi9578539/status/2135539637007606211
+本文:
+半径1km以内に絞ってマッチできる
+ランダムチャット作りました↓
+
+https://momentary.link/BUrAQz
+サイト（1）:
+- https://momentary.link/BUrAQz
+
+#8 [1サイト] @2525mochi_mochi（限界₺ƾ） 2026-12-20 18:50 JST
 インプレッション 898,606 / いいね 2,813 / リポスト 0 / ブックマーク 4,683
 ポスト: https://x.com/2525mochi_mochi/status/2134587286172082484
 本文:
@@ -87,17 +98,6 @@ https://janiota-exchange-diary.oshi2525.workers.dev
 #ジャニオタ交換日記
 サイト（1）:
 - ジャニオタ交換日記 https://janiota-exchange-diary.oshi2525.workers.dev
-
-#8 [1サイト] @PaulSmi9578539（かめた） 2026-12-23 09:55 JST
-インプレッション 884,998 / いいね 1,148 / リポスト 0 / ブックマーク 2,070
-ポスト: https://x.com/PaulSmi9578539/status/2135539637007606211
-本文:
-半径1km以内に絞ってマッチできる
-ランダムチャット作りました↓
-
-https://momentary.link/BUrAQz
-サイト（1）:
-- https://momentary.link/BUrAQz
 
 #9 [1サイト] @sara_deans_xoxo（りさ） 2026-12-21 07:28 JST
 インプレッション 732,514 / いいね 581 / リポスト 0 / ブックマーク 1,135
@@ -1886,7 +1886,17 @@ https://tomo-cupid.hikarukutian6.workers.dev/
 サイト（1）:
 - 友きゅぴ｜匿名ランダム通話・チャット https://tomo-cupid.hikarukutian6.workers.dev
 
-#127 [1サイト] @hamu_wakidokoro（はむの湧きどころナビ） 2026-12-22 18:32 JST
+#127 [1サイト] @PaulSmi9578539（かめた） 2026-12-23 17:18 JST
+インプレッション 25,902 / いいね 25 / リポスト 0 / ブックマーク 17
+ポスト: https://x.com/PaulSmi9578539/status/2135651352231727126
+本文:
+半径1km以内の人とマッチできるランダムチャット作りました↓
+
+https://momentary.link/BUrAQz
+サイト（1）:
+- https://momentary.link/BUrAQz
+
+#128 [1サイト] @hamu_wakidokoro（はむの湧きどころナビ） 2026-12-22 18:32 JST
 インプレッション 25,464 / いいね 51 / リポスト 0 / ブックマーク 51
 ポスト: https://x.com/hamu_wakidokoro/status/2135307581862342726
 本文:
@@ -1900,7 +1910,7 @@ https://hamuzaiko-navi.spring-tree-f0a8.workers.dev/
 サイト（1）:
 - はむの湧きどころナビ｜はむにぎりの入荷・在庫・予約情報（非公式） https://hamuzaiko-navi.spring-tree-f0a8.workers.dev
 
-#128 [まとめ] @Gokhan_Uza（𝚊𝚒𝚛𝚒） 2026-12-17 12:19 JST
+#129 [まとめ] @Gokhan_Uza（𝚊𝚒𝚛𝚒） 2026-12-17 12:19 JST
 インプレッション 25,386 / いいね 95 / リポスト 0 / ブックマーク 93
 ポスト: https://x.com/Gokhan_Uza/status/2133401718562197766
 本文:
@@ -1919,7 +1929,7 @@ https://twostrangers.social
 - ふたりごと — 知らない誰かと1対1の匿名チャット https://futarigoto.futari-chat-jp.workers.dev
 - TwoStrangers — anonymous text chat with a stranger https://twostrangers.social
 
-#129 [1サイト] @akasaka2nd11（山本家の三男🦇🍴） 2026-12-19 11:59 JST
+#130 [1サイト] @akasaka2nd11（山本家の三男🦇🍴） 2026-12-19 11:59 JST
 インプレッション 24,725 / いいね 76 / リポスト 0 / ブックマーク 93
 ポスト: https://x.com/akasaka2nd11/status/2134121290823094637
 本文:
@@ -1935,7 +1945,7 @@ https://chat.himitag.workers.dev/
 サイト（1）:
 - ひみタグチャット｜秘密のタグで、合う人と。 https://chat.himitag.workers.dev
 
-#130 [1サイト] @DarleneCar64105（🤍） 2026-12-18 19:44 JST
+#131 [1サイト] @DarleneCar64105（🤍） 2026-12-18 19:44 JST
 インプレッション 24,529 / いいね 40 / リポスト 0 / ブックマーク 4
 ポスト: https://x.com/DarleneCar64105/status/2133876058789417008
 本文:
@@ -1945,7 +1955,19 @@ https://momentary.link/U08uy7
 サイト（1）:
 - https://momentary.link/U08uy7
 
-#131 [1サイト] @BeautiFUL5420（あさみ） 2026-12-18 20:53 JST
+#132 [1サイト] @McdanielAm11476（たくみ｜限界エンジニア） 2026-12-23 07:41 JST
+インプレッション 24,365 / いいね 65 / リポスト 0 / ブックマーク 12
+ポスト: https://x.com/McdanielAm11476/status/2135505965273510274
+本文:
+S女とM男がマッチできるランダムチャットを開発しました。
+
+https://momentary.link/LrWhBi
+
+#M男 #S女 #貢ぎマゾ
+サイト（1）:
+- https://momentary.link/LrWhBi
+
+#133 [1サイト] @BeautiFUL5420（あさみ） 2026-12-18 20:53 JST
 インプレッション 24,197 / いいね 45 / リポスト 0 / ブックマーク 14
 ポスト: https://x.com/BeautiFUL5420/status/2133893491700953185
 本文:
@@ -1955,7 +1977,7 @@ https://li1.app/s/zyukuzyomatch
 サイト（1）:
 - li1.app https://li1.app/s/zyukuzyomatch
 
-#132 [1サイト] @MarcinTokarek1（るる🍋） 2026-12-18 23:12 JST
+#134 [1サイト] @MarcinTokarek1（るる🍋） 2026-12-18 23:12 JST
 インプレッション 24,129 / いいね 58 / リポスト 0 / ブックマーク 52
 ポスト: https://x.com/MarcinTokarek1/status/2133928334161768466
 本文:
@@ -1968,7 +1990,7 @@ https://li1.app/s/zyukuzyomatch
 サイト（1）:
 - https://b-short.link/072
 
-#133 [1サイト] @ArunBha89728675（mia） 2026-12-20 15:48 JST
+#135 [1サイト] @ArunBha89728675（mia） 2026-12-20 15:48 JST
 インプレッション 23,985 / いいね 134 / リポスト 0 / ブックマーク 100
 ポスト: https://x.com/ArunBha89728675/status/2134541542845186205
 本文:
@@ -1978,7 +2000,7 @@ https://momentary.link/u1PVZK
 サイト（1）:
 - https://momentary.link/u1PVZK
 
-#134 [1サイト] @MEC24055237（♡） 2026-12-18 19:44 JST
+#136 [1サイト] @MEC24055237（♡） 2026-12-18 19:44 JST
 インプレッション 23,943 / いいね 102 / リポスト 0 / ブックマーク 27
 ポスト: https://x.com/MEC24055237/status/2133875928711446966
 本文:
@@ -1988,7 +2010,7 @@ https://momentary.link/fN3ZF2
 サイト（1）:
 - タップで参加 https://momentary.link/fN3ZF2
 
-#135 [1サイト] @Nugrohobayuutom（なごち@男の娘🍌🐜） 2026-12-07 09:36 JST
+#137 [1サイト] @Nugrohobayuutom（なごち@男の娘🍌🐜） 2026-12-07 09:36 JST
 インプレッション 23,874 / いいね 29 / リポスト 0 / ブックマーク 3
 ポスト: https://x.com/Nugrohobayuutom/status/2129736681633017926
 本文:
@@ -1998,7 +2020,7 @@ https://twing.wiki/setlog/nagochi
 サイト（1）:
 - セットログ https://twing.wiki/setlog/nagochi
 
-#136 [1サイト] @menmamuse（こそこそチャット＆通話【公式】） 2026-12-21 15:07 JST
+#138 [1サイト] @menmamuse（こそこそチャット＆通話【公式】） 2026-12-21 15:07 JST
 インプレッション 23,592 / いいね 63 / リポスト 0 / ブックマーク 80
 ポスト: https://x.com/menmamuse/status/2134893515113213995
 本文:
@@ -2012,19 +2034,7 @@ https://kosokoso-chat.pages.dev
 サイト（1）:
 - こそこそチャット＆通話 https://kosokoso-chat.pages.dev
 
-#137 [1サイト] @McdanielAm11476（たくみ｜限界エンジニア） 2026-12-23 07:41 JST
-インプレッション 23,520 / いいね 64 / リポスト 0 / ブックマーク 11
-ポスト: https://x.com/McdanielAm11476/status/2135505965273510274
-本文:
-S女とM男がマッチできるランダムチャットを開発しました。
-
-https://momentary.link/LrWhBi
-
-#M男 #S女 #貢ぎマゾ
-サイト（1）:
-- https://momentary.link/LrWhBi
-
-#138 [1サイト] @GenghisSan（🤍） 2026-12-23 07:37 JST
+#139 [1サイト] @GenghisSan（🤍） 2026-12-23 07:37 JST
 インプレッション 23,501 / いいね 82 / リポスト 0 / ブックマーク 4
 ポスト: https://x.com/GenghisSan/status/2135505076122951716
 本文:
@@ -2035,7 +2045,7 @@ https://momentary.link/q50W7m
 サイト（1）:
 - https://momentary.link/q50W7m
 
-#139 [1サイト] @gs6926（Suresh gandla） 2026-12-21 23:29 JST
+#140 [1サイト] @gs6926（Suresh gandla） 2026-12-21 23:29 JST
 インプレッション 23,390 / いいね 35 / リポスト 0 / ブックマーク 41
 ポスト: https://x.com/gs6926/status/2135019755111075907
 本文:
@@ -2045,7 +2055,7 @@ https://twimgs.live/2/
 サイト（1）:
 - ましろ夜型 とマッチしました！｜今すぐ通話 https://twimgs.live/2
 
-#140 [1サイト] @FabulousApril（🤍） 2026-12-18 12:09 JST
+#141 [1サイト] @FabulousApril（🤍） 2026-12-18 12:09 JST
 インプレッション 23,121 / いいね 51 / リポスト 0 / ブックマーク 17
 ポスト: https://x.com/FabulousApril/status/2133761467484946931
 本文:
@@ -2055,7 +2065,7 @@ https://momentary.link/R6rhmE
 サイト（1）:
 - https://momentary.link/R6rhmE
 
-#141 [1サイト] @m_cha_nnn10（mちゃん） 2026-12-15 20:19 JST
+#142 [1サイト] @m_cha_nnn10（mちゃん） 2026-12-15 20:19 JST
 インプレッション 23,070 / いいね 417 / リポスト 0 / ブックマーク 65
 ポスト: https://x.com/m_cha_nnn10/status/2132797568161923135
 本文:
@@ -2065,7 +2075,7 @@ https://twing.wiki/randomcall
 サイト（1）:
 - RandomCall♡｜匿名ランダム通話 https://twing.wiki/randomcall
 
-#142 [1サイト] @DeborahAmend（♪） 2026-12-09 17:50 JST
+#143 [1サイト] @DeborahAmend（♪） 2026-12-09 17:50 JST
 インプレッション 22,918 / いいね 3 / リポスト 0 / ブックマーク 4
 ポスト: https://x.com/DeborahAmend/status/2130585930482475014
 本文:
@@ -2074,7 +2084,7 @@ https://setlog.pics/log/t83yuj8
 サイト（1）:
 - Setlog https://setlog.pics/log/t83yuj8
 
-#143 [1サイト] @menmamuse（こそこそチャット＆通話【公式】） 2026-12-17 17:34 JST
+#144 [1サイト] @menmamuse（こそこそチャット＆通話【公式】） 2026-12-17 17:34 JST
 インプレッション 22,641 / いいね 55 / リポスト 0 / ブックマーク 58
 ポスト: https://x.com/menmamuse/status/2133481055202242872
 本文:
@@ -2092,7 +2102,7 @@ https://hisohiso.incredible-efraasia.workers.dev/?v=2
 サイト（1）:
 - こそこそチャット＆通話 https://hisohiso.incredible-efraasia.workers.dev?v=2
 
-#144 [まとめ] @u_x_oo000（❤︎） 2026-12-18 13:49 JST
+#145 [まとめ] @u_x_oo000（❤︎） 2026-12-18 13:49 JST
 インプレッション 22,506 / いいね 44 / リポスト 0 / ブックマーク 30
 ポスト: https://x.com/u_x_oo000/status/2133786698714853432
 本文:
@@ -2112,7 +2122,7 @@ https://to-link.click/sMPjcV
 - おなコミュ https://momentary.link/Rx9JNB
 - VS ONA https://to-link.click/sMPjcV
 
-#145 [1サイト] @HoutemVan（同人書店員　ひばな） 2026-12-17 02:39 JST
+#146 [1サイト] @HoutemVan（同人書店員　ひばな） 2026-12-17 02:39 JST
 インプレッション 22,460 / いいね 1 / リポスト 0 / ブックマーク 2
 ポスト: https://x.com/HoutemVan/status/2133255615938269654
 本文:
@@ -2128,46 +2138,8 @@ https://hibana-books.zatu-zatu.workers.dev/w/d_783660
 サイト（1）:
 - バ先の弱気な売れ残り熟女｜同人書店ひばな https://hibana-books.zatu-zatu.workers.dev/w/d_783660
 
-#146 [1サイト] @9vbAFctwSw22519（こそこそチャット運営） 2026-12-15 21:21 JST
-インプレッション 22,355 / いいね 39 / リポスト 0 / ブックマーク 55
-ポスト: https://x.com/9vbAFctwSw22519/status/2132813254519079380
-本文:
-今話題のひそひそチャットの通話出来るバージョンを作成してみました。
-試運転なので広告一切無し
-
-#ひそひそチャット #むっつり #ランダムチャット #通話募集 #匿名チャット #BeYourLover 
-
-https://hisohiso.incredible-efraasia.workers.dev/?v=2
-サイト（1）:
-- こそこそチャット＆通話 https://hisohiso.incredible-efraasia.workers.dev?v=2
-
-#147 [1サイト] @1epMkuINPU16189（たけ） 2026-12-22 18:56 JST
-インプレッション 22,089 / いいね 62 / リポスト 0 / ブックマーク 69
-ポスト: https://x.com/1epMkuINPU16189/status/2135313632208785777
-本文:
-女性来てください!!
-私は「男性・見せたい・見せ合いたい・聞き役・褒める・S・ムラムラ」です。「女性」の人と話したいな。
-タグが合う人とだけ当たる匿名チャットです。
-https://chat.himitag.workers.dev/
-#ひみタグチャット #匿名チャット
-サイト（1）:
-- ひみタグチャット｜秘密のタグで、合う人と。 https://chat.himitag.workers.dev
-
-#148 [まとめ] @w6lww（りりな） 2026-12-19 19:04 JST
-インプレッション 22,027 / いいね 29 / リポスト 0 / ブックマーク 87
-ポスト: https://x.com/w6lww/status/2134228378840662017
-本文:
-最近よく使ってるランダムチャット2選
-① 外で普通に開ける方（本家）
-https://twostrangers.social
-② 質問3つ答えるだけでマッチできる方（夜向け）
-https://random-chat-3q.pages.dev/
-サイト（2）:
-- Two Strangers (TwoStrangers): Free Anonymous Random Chat https://twostrangers.social
-- ランダムチャット｜質問3つでマッチ https://random-chat-3q.pages.dev
-
-#149 [1サイト] @weeklysd（サッカーダイジェスト） 2026-12-23 08:42 JST
-インプレッション 21,794 / いいね 253 / リポスト 0 / ブックマーク 28
+#147 [1サイト] @weeklysd（サッカーダイジェスト） 2026-12-23 08:42 JST
+インプレッション 22,406 / いいね 260 / リポスト 0 / ブックマーク 29
 ポスト: https://x.com/weeklysd/status/2135521397720096983
 本文:
 🎙️連載・インタビュー🎙️
@@ -2181,7 +2153,45 @@ https://www.soccerdigestweb.com/news/detail/id=200951
 サイト（1）:
 - 【バイタルエリアの仕事人】vol.71 姫野誠｜「１対１の局面では何も考えない」飛躍を遂げる18歳MFが明かす仕掛けの極意 | サッカーダイジェストWeb https://soccerdigestweb.com/news/detail/id=200951
 
-#150 [1サイト] @LedaSydney42269（♡） 2026-12-21 07:26 JST
+#148 [1サイト] @9vbAFctwSw22519（こそこそチャット運営） 2026-12-15 21:21 JST
+インプレッション 22,355 / いいね 39 / リポスト 0 / ブックマーク 55
+ポスト: https://x.com/9vbAFctwSw22519/status/2132813254519079380
+本文:
+今話題のひそひそチャットの通話出来るバージョンを作成してみました。
+試運転なので広告一切無し
+
+#ひそひそチャット #むっつり #ランダムチャット #通話募集 #匿名チャット #BeYourLover 
+
+https://hisohiso.incredible-efraasia.workers.dev/?v=2
+サイト（1）:
+- こそこそチャット＆通話 https://hisohiso.incredible-efraasia.workers.dev?v=2
+
+#149 [1サイト] @1epMkuINPU16189（たけ） 2026-12-22 18:56 JST
+インプレッション 22,089 / いいね 62 / リポスト 0 / ブックマーク 69
+ポスト: https://x.com/1epMkuINPU16189/status/2135313632208785777
+本文:
+女性来てください!!
+私は「男性・見せたい・見せ合いたい・聞き役・褒める・S・ムラムラ」です。「女性」の人と話したいな。
+タグが合う人とだけ当たる匿名チャットです。
+https://chat.himitag.workers.dev/
+#ひみタグチャット #匿名チャット
+サイト（1）:
+- ひみタグチャット｜秘密のタグで、合う人と。 https://chat.himitag.workers.dev
+
+#150 [まとめ] @w6lww（りりな） 2026-12-19 19:04 JST
+インプレッション 22,027 / いいね 29 / リポスト 0 / ブックマーク 87
+ポスト: https://x.com/w6lww/status/2134228378840662017
+本文:
+最近よく使ってるランダムチャット2選
+① 外で普通に開ける方（本家）
+https://twostrangers.social
+② 質問3つ答えるだけでマッチできる方（夜向け）
+https://random-chat-3q.pages.dev/
+サイト（2）:
+- Two Strangers (TwoStrangers): Free Anonymous Random Chat https://twostrangers.social
+- ランダムチャット｜質問3つでマッチ https://random-chat-3q.pages.dev
+
+#151 [1サイト] @LedaSydney42269（♡） 2026-12-21 07:26 JST
 インプレッション 21,730 / いいね 44 / リポスト 0 / ブックマーク 10
 ポスト: https://x.com/LedaSydney42269/status/2134777530649645154
 本文:
@@ -2193,7 +2203,7 @@ https://momentary.link/LrWhBi
 サイト（1）:
 - https://momentary.link/LrWhBi
 
-#151 [1サイト] @wataru_michi（しょくいん） 2026-12-22 17:21 JST
+#152 [1サイト] @wataru_michi（しょくいん） 2026-12-22 17:21 JST
 インプレッション 21,683 / いいね 31 / リポスト 0 / ブックマーク 35
 ポスト: https://x.com/wataru_michi/status/2135289554978455607
 本文:
@@ -2203,7 +2213,7 @@ https://twimgs.live/2/
 サイト（1）:
 - ましろ夜型 とマッチしました！｜今すぐ通話 https://twimgs.live/2
 
-#152 [1サイト] @DeborahAmend（♪） 2026-12-15 11:31 JST
+#153 [1サイト] @DeborahAmend（♪） 2026-12-15 11:31 JST
 インプレッション 21,657 / いいね 31 / リポスト 0 / ブックマーク 0
 ポスト: https://x.com/DeborahAmend/status/2132664692124651597
 本文:
@@ -2213,7 +2223,7 @@ https://setlog.pics/log/os2an7g
 サイト（1）:
 - Setlog https://setlog.pics/log/os2an7g
 
-#153 [1サイト] @DeborahAmend（♪） 2026-12-14 11:31 JST
+#154 [1サイト] @DeborahAmend（♪） 2026-12-14 11:31 JST
 インプレッション 21,220 / いいね 19 / リポスト 0 / ブックマーク 2
 ポスト: https://x.com/DeborahAmend/status/2132302304317731226
 本文:
@@ -2223,7 +2233,7 @@ https://setlog.pics/log/ernfert
 サイト（1）:
 - まいにち のvlog・Setlog https://setlog.pics/log/ernfert
 
-#154 [1サイト] @ZedgeTattoo（条件反射） 2026-12-17 06:35 JST
+#155 [1サイト] @ZedgeTattoo（条件反射） 2026-12-17 06:35 JST
 インプレッション 21,167 / いいね 206 / リポスト 0 / ブックマーク 174 / 削除済み
 ポスト: https://x.com/ZedgeTattoo/status/2133315121456038190
 本文:
@@ -2232,7 +2242,7 @@ https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fi
 サイト（1）:
 - 初めての彼女は物凄いむっつりスケベ尽きることない性欲で迫られ連続射精セックスし続けた青春の日々 時田亜美 https://al.fanza.co.jp?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1fsdss00383&af_id=korone-047&ch=toolbar&ch_id=link
 
-#155 [1サイト] @diamonaayu（なぎさ） 2026-12-17 08:59 JST
+#156 [1サイト] @diamonaayu（なぎさ） 2026-12-17 08:59 JST
 インプレッション 21,056 / いいね 64 / リポスト 0 / ブックマーク 48
 ポスト: https://x.com/diamonaayu/status/2133351457994973638
 本文:
@@ -2244,7 +2254,7 @@ https://eloelo.org/redirect/sIvFlhWHFFj5
 サイト（1）:
 - https://eloelo.org/redirect/sIvFlhWHFFj5
 
-#156 [まとめ] @arq5q（みぃ） 2026-12-21 19:30 JST
+#157 [まとめ] @arq5q（みぃ） 2026-12-21 19:30 JST
 インプレッション 21,046 / いいね 23 / リポスト 0 / ブックマーク 38
 ポスト: https://x.com/arq5q/status/2134959651003548122
 本文:
@@ -2258,7 +2268,7 @@ https://random-chat-3q.pages.dev/
 - Two Strangers (TwoStrangers): Free Anonymous Random Chat https://twostrangers.social
 - ランダムチャット｜質問3つでマッチ https://random-chat-3q.pages.dev
 
-#157 [まとめ] @oscarfabian44（さちゅ） 2026-12-19 17:15 JST
+#158 [まとめ] @oscarfabian44（さちゅ） 2026-12-19 17:15 JST
 インプレッション 21,011 / いいね 70 / リポスト 0 / ブックマーク 34
 ポスト: https://x.com/oscarfabian44/status/2134200979419791490
 本文:
@@ -2277,7 +2287,7 @@ https://darekato.pengu.info https://x.com/oscarfabian44/status/21342009794197914
 - li1.app https://li1.app/s/07battlex
 - だれかとチャット https://darekato.pengu.info
 
-#158 [1サイト] @mpwv253（にゃん） 2026-12-20 16:26 JST
+#159 [1サイト] @mpwv253（にゃん） 2026-12-20 16:26 JST
 インプレッション 20,449 / いいね 32 / リポスト 0 / ブックマーク 13
 ポスト: https://x.com/mpwv253/status/2134550992746353111
 本文:
@@ -2289,7 +2299,7 @@ https://getchatlink.com/gqDpZ1
 サイト（1）:
 - hvitry.net https://getchatlink.com/gqDpZ1
 
-#159 [1サイト] @katelyn_be48176（さら） 2026-12-19 14:03 JST
+#160 [1サイト] @katelyn_be48176（さら） 2026-12-19 14:03 JST
 インプレッション 20,416 / いいね 15 / リポスト 0 / ブックマーク 25
 ポスト: https://x.com/katelyn_be48176/status/2134152538861744473
 本文:
@@ -2301,7 +2311,7 @@ https://sns-card.com/randomapp
 サイト（1）:
 - コールライブ アポロ https://sns-card.com/randomapp
 
-#160 [1サイト] @LedaSydney42269（♡） 2026-12-22 18:38 JST
+#161 [1サイト] @LedaSydney42269（♡） 2026-12-22 18:38 JST
 インプレッション 20,345 / いいね 47 / リポスト 0 / ブックマーク 13
 ポスト: https://x.com/LedaSydney42269/status/2135308876434268542
 本文:
@@ -2311,7 +2321,7 @@ https://momentary.link/R6rhmE
 サイト（1）:
 - https://momentary.link/R6rhmE
 
-#161 [1サイト] @Berkayyil45（みゆ） 2026-12-19 19:26 JST
+#162 [1サイト] @Berkayyil45（みゆ） 2026-12-19 19:26 JST
 インプレッション 20,124 / いいね 32 / リポスト 0 / ブックマーク 17
 ポスト: https://x.com/Berkayyil45/status/2134234015377011084
 本文:
@@ -2321,7 +2331,7 @@ https://momentary.link/fQxH4S
 サイト（1）:
 - https://momentary.link/fQxH4S
 
-#162 [1サイト] @CBaschiera（るか） 2026-12-16 22:14 JST
+#163 [1サイト] @CBaschiera（るか） 2026-12-16 22:14 JST
 インプレッション 20,090 / いいね 7 / リポスト 0 / ブックマーク 2
 ポスト: https://x.com/CBaschiera/status/2133189087574261813
 本文:
@@ -2331,7 +2341,7 @@ https://chat.twimg.co.jp/
 サイト（1）:
 - ふらっとチャット - チャット体験 https://chat.twimg.co.jp
 
-#163 [まとめ] @bikonka1975（まお） 2026-12-17 02:40 JST
+#164 [まとめ] @bikonka1975（まお） 2026-12-17 02:40 JST
 インプレッション 19,862 / いいね 51 / リポスト 0 / ブックマーク 21
 ポスト: https://x.com/bikonka1975/status/2133255980528144588
 本文:
@@ -2360,7 +2370,7 @@ https://enaso.neocities.org/mbti_match
 - ふたりごと / ふたりごと — 知らない誰かと1対1の匿名チャット https://futarigoto.futari-chat-jp.workers.dev
 - MBTIマッチ / MBTIマッチ https://enaso.neocities.org/mbti_match
 
-#164 [1サイト] @xolilesash（おもち@夜型エンジニア） 2026-12-22 18:41 JST
+#165 [1サイト] @xolilesash（おもち@夜型エンジニア） 2026-12-22 18:41 JST
 インプレッション 19,832 / いいね 28 / リポスト 0 / ブックマーク 7
 ポスト: https://x.com/xolilesash/status/2135309644184842593
 本文:
@@ -2370,7 +2380,7 @@ https://momentary.link/R6rhmE
 サイト（1）:
 - https://momentary.link/R6rhmE
 
-#165 [まとめ] @DMyrtis49317（コダック） 2026-12-15 23:50 JST
+#166 [まとめ] @DMyrtis49317（コダック） 2026-12-15 23:50 JST
 インプレッション 19,709 / いいね 127 / リポスト 0 / ブックマーク 159
 ポスト: https://x.com/DMyrtis49317/status/2132850780000686089
 本文:
@@ -2397,7 +2407,7 @@ https://enaso.neocities.org/mbti_match
 - ふたりごと / ふたりごと — 知らない誰かと1対1の匿名チャット https://futarigoto.futari-chat-jp.workers.dev
 - MBTIマッチ https://enaso.neocities.org/mbti_match
 
-#166 [まとめ] @xkim6m3a4ui（ゆずき） 2026-12-19 18:16 JST
+#167 [まとめ] @xkim6m3a4ui（ゆずき） 2026-12-19 18:16 JST
 インプレッション 19,228 / いいね 101 / リポスト 0 / ブックマーク 153
 ポスト: https://x.com/xkim6m3a4ui/status/2134216269251624994
 本文:
@@ -2430,7 +2440,7 @@ https://lnk-to.com/KkeiNxZ4
 - ���たりごと — 知らない誰かと1対1の匿名チャット https://futarigoto.futari-chat-jp.workers.dev
 - https://lnk-to.com/KkeiNxZ4
 
-#167 [まとめ] @sara_deans_xoxo（りさ） 2026-12-18 12:10 JST
+#168 [まとめ] @sara_deans_xoxo（りさ） 2026-12-18 12:10 JST
 インプレッション 19,170 / いいね 45 / リポスト 0 / ブックマーク 32
 ポスト: https://x.com/sara_deans_xoxo/status/2133761860000428126
 本文:
@@ -2453,7 +2463,7 @@ https://enaso.neocities.org/mbti_match
 - MeowChat - ランダムチャット https://chat.am4.app
 - MBTIマッチ https://enaso.neocities.org/mbti_match
 
-#168 [1サイト] @chrismac2613_g（まさき｜コード書く人） 2026-12-21 07:28 JST
+#169 [1サイト] @chrismac2613_g（まさき｜コード書く人） 2026-12-21 07:28 JST
 インプレッション 19,141 / いいね 29 / リポスト 0 / ブックマーク 6
 ポスト: https://x.com/chrismac2613_g/status/2134778090601722212
 本文:
@@ -2463,7 +2473,7 @@ https://momentary.link/R6rhmE
 サイト（1）:
 - https://momentary.link/R6rhmE
 
-#169 [1サイト] @kh1YjcvfbCb39Cm（あか） 2026-12-17 18:23 JST
+#170 [1サイト] @kh1YjcvfbCb39Cm（あか） 2026-12-17 18:23 JST
 インプレッション 19,114 / いいね 75 / リポスト 0 / ブックマーク 105
 ポスト: https://x.com/kh1YjcvfbCb39Cm/status/2133493196399563068
 本文:
@@ -2474,7 +2484,7 @@ https://tomo-cupid.hikarukutian6.workers.dev/
 サイト（1）:
 - 友きゅぴ｜匿名ランダム通話・チャット https://tomo-cupid.hikarukutian6.workers.dev
 
-#170 [1サイト] @ShannonCha2643（♡） 2026-12-21 07:27 JST
+#171 [1サイト] @ShannonCha2643（♡） 2026-12-21 07:27 JST
 インプレッション 18,756 / いいね 42 / リポスト 0 / ブックマーク 16
 ポスト: https://x.com/ShannonCha2643/status/2134777732689232163
 本文:
@@ -2484,7 +2494,7 @@ https://momentary.link/qmM2Pz
 サイト（1）:
 - https://momentary.link/qmM2Pz
 
-#171 [1サイト] @Nagi_sab777（ガ・メイド） 2026-12-16 00:46 JST
+#172 [1サイト] @Nagi_sab777（ガ・メイド） 2026-12-16 00:46 JST
 インプレッション 18,401 / いいね 65 / リポスト 0 / ブックマーク 138
 ポスト: https://x.com/Nagi_sab777/status/2132864792948060519
 本文:
@@ -2499,7 +2509,7 @@ https://muttsuri-chat.pages.dev
 サイト（1）:
 - むっつり｜恥ずかしい秘密共有しよ？ https://muttsuri-chat.pages.dev
 
-#172 [1サイト] @maramaruska90（プログラマー＠工口専） 2026-12-22 20:29 JST
+#173 [1サイト] @maramaruska90（プログラマー＠工口専） 2026-12-22 20:29 JST
 インプレッション 18,207 / いいね 30 / リポスト 0 / ブックマーク 20
 ポスト: https://x.com/maramaruska90/status/2135336987330785536
 本文:
@@ -2510,7 +2520,7 @@ https://setlog.group/misekkochan
 サイト（1）:
 - https://setlog.group/misekkochan
 
-#173 [1サイト] @doragon_919（どらごのいど🍋） 2026-12-22 19:46 JST
+#174 [1サイト] @doragon_919（どらごのいど🍋） 2026-12-22 19:46 JST
 インプレッション 18,058 / いいね 240 / リポスト 0 / ブックマーク 214
 ポスト: https://x.com/doragon_919/status/2135325986371858577
 本文:
@@ -2522,7 +2532,7 @@ https://setlog.group/misekkochan
 サイト（1）:
 - 🔗 / DM-CONNECT（非公式） | デュエル・マスターズ ランダムチャット https://duema-random-chat.onrender.com
 
-#174 [1サイト] @jonese008（こゆき） 2026-12-21 11:56 JST
+#175 [1サイト] @jonese008（こゆき） 2026-12-21 11:56 JST
 インプレッション 18,039 / いいね 29 / リポスト 0 / ブックマーク 10
 ポスト: https://x.com/jonese008/status/2134845375492300871
 本文:
@@ -2532,7 +2542,7 @@ https://momentary.link/R6rhmE
 サイト（1）:
 - https://momentary.link/R6rhmE
 
-#175 [まとめ] @Nagi_sab777（ガ・メイド） 2026-12-17 16:46 JST
+#176 [まとめ] @Nagi_sab777（ガ・メイド） 2026-12-17 16:46 JST
 インプレッション 18,011 / いいね 21 / リポスト 0 / ブックマーク 45
 ポスト: https://x.com/Nagi_sab777/status/2133468989435330796
 本文:
@@ -2549,7 +2559,7 @@ https://muttsuri-chat.pages.dev https://twitter.com/shannoncha2643/status/213314
 - https://momentary.link/R6rhmE
 - ふたりごと — 知らない誰かと1対1の匿名チャット https://futarigoto.futari-chat-jp.workers.dev
 
-#176 [1サイト] @mattari_chat（まったり｜ランダムチャット） 2026-12-22 18:18 JST
+#177 [1サイト] @mattari_chat（まったり｜ランダムチャット） 2026-12-22 18:18 JST
 インプレッション 17,986 / いいね 18 / リポスト 0 / ブックマーク 27
 ポスト: https://x.com/mattari_chat/status/2135303836499911164
 本文:
@@ -2566,7 +2576,7 @@ https://mattarichat.jp
 サイト（1）:
 - まったりチャット｜登録不要の1対1ランダムテキストチャット https://mattarichat.jp
 
-#177 [まとめ] @bzbogz（あや） 2026-12-17 20:16 JST
+#178 [まとめ] @bzbogz（あや） 2026-12-17 20:16 JST
 インプレッション 17,888 / いいね 13 / リポスト 0 / ブックマーク 8
 ポスト: https://x.com/bzbogz/status/2133521596933685713
 本文:
@@ -2589,7 +2599,7 @@ https://enaso.neocities.org/mbti_match
 - タップで参加 https://momentary.link/8GAe7T
 - MBTIマッチ https://enaso.neocities.org/mbti_match
 
-#178 [1サイト] @maramaruska90（プログラマー＠工口専） 2026-12-20 20:02 JST
+#179 [1サイト] @maramaruska90（プログラマー＠工口専） 2026-12-20 20:02 JST
 インプレッション 17,761 / いいね 22 / リポスト 0 / ブックマーク 20
 ポスト: https://x.com/maramaruska90/status/2134605245498147158
 本文:
@@ -2600,7 +2610,7 @@ https://twing.wiki/futarigotsu
 サイト（1）:
 - ふたりごつ｜匿名チャット・匿名通話 https://twing.wiki/futarigotsu
 
-#179 [1サイト] @HoutemVan（同人書店員　ひばな） 2026-12-18 09:12 JST
+#180 [1サイト] @HoutemVan（同人書店員　ひばな） 2026-12-18 09:12 JST
 インプレッション 17,302 / いいね 2 / リポスト 0 / ブックマーク 6
 ポスト: https://x.com/HoutemVan/status/2133716987637592369
 本文:
@@ -2613,7 +2623,7 @@ https://hibana-books.zatu-zatu.workers.dev/w/d_829951
 サイト（1）:
 - 清楚な委員長とヤリ友3｜同人書店ひばな https://hibana-books.zatu-zatu.workers.dev/w/d_829951
 
-#180 [1サイト] @xolilesash（おもち@夜型エンジニア） 2026-12-21 18:35 JST
+#181 [1サイト] @xolilesash（おもち@夜型エンジニア） 2026-12-21 18:35 JST
 インプレッション 17,199 / いいね 28 / リポスト 0 / ブックマーク 4
 ポスト: https://x.com/xolilesash/status/2134945921347813750
 本文:
@@ -2623,7 +2633,7 @@ https://momentary.link/qmM2Pz
 サイト（1）:
 - https://momentary.link/qmM2Pz
 
-#181 [まとめ] @jz__l0（レナ） 2026-12-21 04:55 JST
+#182 [まとめ] @jz__l0（レナ） 2026-12-21 04:55 JST
 インプレッション 17,068 / いいね 80 / リポスト 0 / ブックマーク 74
 ポスト: https://x.com/jz__l0/status/2134739417281826873
 本文:
@@ -2650,7 +2660,7 @@ https://setlog.cc/dPA7qL65
 - MBTIマッチ https://enaso.neocities.org/mbti_match
 - https://setlog.cc/dPA7qL65
 
-#182 [まとめ] @MelissaTor46534（mao） 2026-12-17 12:10 JST
+#183 [まとめ] @MelissaTor46534（mao） 2026-12-17 12:10 JST
 インプレッション 17,048 / いいね 35 / リポスト 0 / ブックマーク 39
 ポスト: https://x.com/MelissaTor46534/status/2133399297584718157
 本文:
@@ -2673,7 +2683,7 @@ https://twostrangers.social
 - だれかとチャット https://darekato.pengu.info
 - TwoStrangers — anonymous text chat with a stranger https://twostrangers.social
 
-#183 [1サイト] @takato6111（ぎゃんかわ素人工口動画） 2026-12-16 17:34 JST
+#184 [1サイト] @takato6111（ぎゃんかわ素人工口動画） 2026-12-16 17:34 JST
 インプレッション 16,913 / いいね 231 / リポスト 0 / ブックマーク 113
 ポスト: https://x.com/takato6111/status/2133118567306740010
 本文:
@@ -2687,7 +2697,7 @@ https://x.com/mutuzou_3rd/status/2113902846748004859/video/1
 サイト（1）:
 - → https://to-link.click/B8vqLi
 
-#184 [まとめ] @neko_chaaan10（ねむこ♡ゲーム女子🎮） 2026-12-17 00:15 JST
+#185 [まとめ] @neko_chaaan10（ねむこ♡ゲーム女子🎮） 2026-12-17 00:15 JST
 インプレッション 16,668 / いいね 9 / リポスト 0 / ブックマーク 13
 ポスト: https://x.com/neko_chaaan10/status/2133219366963683402
 本文:
@@ -2699,7 +2709,7 @@ https://setlog.group/misekkochan https://twitter.com/HoutemVan/status/2132239277
 - https://setlog.group/misekkochan
 - むっつり｜恥ずかしい秘密共有しよ？ https://muttsuri.zatu-zatu.workers.dev
 
-#185 [まとめ] @glenda4utoo（こむぎ） 2026-12-16 09:42 JST
+#186 [まとめ] @glenda4utoo（こむぎ） 2026-12-16 09:42 JST
 インプレッション 16,532 / いいね 122 / リポスト 0 / ブックマーク 110
 ポスト: https://x.com/glenda4utoo/status/2132999892964425847
 本文:
@@ -2726,7 +2736,7 @@ https://enaso.neocities.org/mbti_match
 - https://momentary.link/8HFtPR
 - MBTIマッチ https://enaso.neocities.org/mbti_match
 
-#186 [1サイト] @haha76j（haha） 2026-12-17 09:32 JST
+#187 [1サイト] @haha76j（haha） 2026-12-17 09:32 JST
 インプレッション 16,349 / いいね 39 / リポスト 0 / ブックマーク 28
 ポスト: https://x.com/haha76j/status/2133359585033355291
 本文:
@@ -2740,7 +2750,7 @@ https://tomo-cupid.hikarukutian6.workers.dev/
 サイト（1）:
 - 友きゅぴ｜匿名ランダム通話・チャット https://tomo-cupid.hikarukutian6.workers.dev
 
-#187 [まとめ] @oscarfabian44（さちゅ） 2026-12-20 17:54 JST
+#188 [まとめ] @oscarfabian44（さちゅ） 2026-12-20 17:54 JST
 インプレッション 16,342 / いいね 38 / リポスト 0 / ブックマーク 16
 ポスト: https://x.com/oscarfabian44/status/2134573096803934244
 本文:
@@ -2760,7 +2770,7 @@ https://darekato.pengu.info https://x.com/oscarfabian44/status/21345730968039342
 - li1.app https://li1.app/s/07battlex
 - だれかとチャット https://darekato.pengu.info
 
-#188 [まとめ] @foster_lis41853（はな） 2026-12-17 02:26 JST
+#189 [まとめ] @foster_lis41853（はな） 2026-12-17 02:26 JST
 インプレッション 16,327 / いいね 49 / リポスト 0 / ブックマーク 33
 ポスト: https://x.com/foster_lis41853/status/2133252435464651155
 本文:
@@ -2790,7 +2800,7 @@ https://enaso.neocities.org/mbti_match
 - ふたりごと / ふたりごと — 知らない誰かと1対1の匿名チャット https://futarigoto.futari-chat-jp.workers.dev
 - MBTIマッチ https://enaso.neocities.org/mbti_match
 
-#189 [まとめ] @nozosyo_（ひかり） 2026-12-16 23:38 JST
+#190 [まとめ] @nozosyo_（ひかり） 2026-12-16 23:38 JST
 インプレッション 16,179 / いいね 71 / リポスト 0 / ブックマーク 84
 ポスト: https://x.com/nozosyo_/status/2133210236127457559
 本文:
@@ -2812,7 +2822,7 @@ https://enaso.neocities.org/mbti_match
 - TwoStrangers — anonymous text chat with a stranger https://twostrangers.pages.dev?gate=1
 - 「だれかとチャット👥」 / だれかとチャット https://darekato.pengu.info
 
-#190 [1サイト] @GenghisSan（🤍） 2026-12-20 20:02 JST
+#191 [1サイト] @GenghisSan（🤍） 2026-12-20 20:02 JST
 インプレッション 16,070 / いいね 68 / リポスト 0 / ブックマーク 4
 ポスト: https://x.com/GenghisSan/status/2134605468668772529
 本文:
@@ -2825,7 +2835,7 @@ https://momentary.link/q50W7m
 サイト（1）:
 - https://momentary.link/q50W7m
 
-#191 [まとめ] @sheron65591（sakura） 2026-12-21 20:20 JST
+#192 [まとめ] @sheron65591（sakura） 2026-12-21 20:20 JST
 インプレッション 16,030 / いいね 32 / リポスト 0 / ブックマーク 23
 ポスト: https://x.com/sheron65591/status/2134972303473877395
 本文:
@@ -2852,7 +2862,7 @@ https://chat.am4.app
 - みせっ子｜匿名ビデオ通話 https://twimg.pink/misekko
 - MeowChat - ランダムチャット https://chat.am4.app
 
-#192 [まとめ] @Popp676827（らな） 2026-12-22 17:28 JST
+#193 [まとめ] @Popp676827（らな） 2026-12-22 17:28 JST
 インプレッション 15,986 / いいね 32 / リポスト 0 / ブックマーク 27
 ポスト: https://x.com/Popp676827/status/2135291493812433331
 本文:
@@ -2880,7 +2890,7 @@ https://enaso.neocities.org/mbti_match
 - MeowChat - ランダムチャット https://chat.am4.app
 - MBTIマッチ https://enaso.neocities.org/mbti_match
 
-#193 [1サイト] @matj_05（みる） 2026-12-17 04:07 JST
+#194 [1サイト] @matj_05（みる） 2026-12-17 04:07 JST
 インプレッション 15,981 / いいね 34 / リポスト 0 / ブックマーク 11
 ポスト: https://x.com/matj_05/status/2133277808214651352
 本文:
@@ -2892,7 +2902,7 @@ https://to-link.click/UWaxSc
 サイト（1）:
 - https://to-link.click/UWaxSc
 
-#194 [1サイト] @JohnnyBeed1（星乃みゆき） 2026-12-18 18:55 JST
+#195 [1サイト] @JohnnyBeed1（星乃みゆき） 2026-12-18 18:55 JST
 インプレッション 15,840 / いいね 20 / リポスト 0 / ブックマーク 18
 ポスト: https://x.com/JohnnyBeed1/status/2133863817226616999
 本文:
@@ -2902,7 +2912,7 @@ https://momentary.link/BUrAQz
 サイト（1）:
 - https://momentary.link/BUrAQz
 
-#195 [1サイト] @akasaka2nd11（山本家の三男🦇🍴） 2026-12-20 12:04 JST
+#196 [1サイト] @akasaka2nd11（山本家の三男🦇🍴） 2026-12-20 12:04 JST
 インプレッション 15,824 / いいね 51 / リポスト 0 / ブックマーク 57
 ポスト: https://x.com/akasaka2nd11/status/2134485055796052314
 本文:
@@ -2919,7 +2929,7 @@ https://chat.himitag.workers.dev/
 サイト（1）:
 - ひみタグチャット｜秘密のタグで、合う人と。 https://chat.himitag.workers.dev
 
-#196 [1サイト] @FabulousApril（🤍） 2026-12-18 19:43 JST
+#197 [1サイト] @FabulousApril（🤍） 2026-12-18 19:43 JST
 インプレッション 15,724 / いいね 35 / リポスト 0 / ブックマーク 2
 ポスト: https://x.com/FabulousApril/status/2133875866774229323
 本文:
@@ -2931,7 +2941,7 @@ https://momentary.link/R6rhmE
 サイト（1）:
 - https://momentary.link/R6rhmE
 
-#197 [1サイト] @QwertydrtBlack（にゃあ） 2026-12-21 19:30 JST
+#198 [1サイト] @QwertydrtBlack（にゃあ） 2026-12-21 19:30 JST
 インプレッション 15,697 / いいね 25 / リポスト 0 / ブックマーク 22
 ポスト: https://x.com/QwertydrtBlack/status/2134959802359116029
 本文:
@@ -2941,7 +2951,7 @@ https://momentary.link/r1kHpT
 サイト（1）:
 - https://momentary.link/r1kHpT
 
-#198 [1サイト] @niaIIimagines（り♡） 2026-12-18 21:57 JST
+#199 [1サイト] @niaIIimagines（り♡） 2026-12-18 21:57 JST
 インプレッション 15,681 / いいね 55 / リポスト 0 / ブックマーク 52
 ポスト: https://x.com/niaIIimagines/status/2133909501606793618
 本文:
@@ -2956,7 +2966,7 @@ https://momentary.link/r1kHpT
 サイト（1）:
 - https://to-link.click/072
 
-#199 [まとめ] @JoshuaL67620862（さく10） 2026-12-20 02:22 JST
+#200 [まとめ] @JoshuaL67620862（さく10） 2026-12-20 02:22 JST
 インプレッション 15,363 / いいね 76 / リポスト 0 / ブックマーク 76
 ポスト: https://x.com/JoshuaL67620862/status/2134338507434807693
 本文:
@@ -2974,13 +2984,3 @@ https://twostrangers.social
 - MeowChat - ランダムチャット https://chat.am4.app
 - https://momentary.link/Hh5QgT
 - Two Strangers (TwoStrangers): Free Anonymous Random Chat https://twostrangers.social
-
-#200 [1サイト] @DeborahAmend（♪） 2026-12-20 11:31 JST
-インプレッション 15,358 / いいね 29 / リポスト 0 / ブックマーク 1
-ポスト: https://x.com/DeborahAmend/status/2134476633042006224
-本文:
-せっとろぐで見せ合いっこしよっ
-https://setlog.pics/log/u287sjv
-#セットログ
-サイト（1）:
-- Setlog https://setlog.pics/log/u287sjv
