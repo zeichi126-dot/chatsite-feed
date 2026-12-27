@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-27T21:07:02+09:00",
- "count": 4609,
- "singleCount": 3135,
- "multiCount": 1474,
- "bytes": 3470085,
+ "generatedAt": "2026-12-28T00:07:45+09:00",
+ "count": 4677,
+ "singleCount": 3178,
+ "multiCount": 1499,
+ "bytes": 3519355,
  "dataUrl": "https://zeichi126-dot.github.io/chatsite-feed/data/chatsite-feed.json",
  "rawDataUrl": "https://raw.githubusercontent.com/zeichi126-dot/chatsite-feed/main/data/chatsite-feed.json",
  "pageUrl": "https://zeichi126-dot.github.io/chatsite-feed/",
@@ -131,6 +131,10 @@
   {
    "pages": "https://zeichi126-dot.github.io/chatsite-feed/data/parts/part-31.json",
    "raw": "https://raw.githubusercontent.com/zeichi126-dot/chatsite-feed/main/data/parts/part-31.json"
+  },
+  {
+   "pages": "https://zeichi126-dot.github.io/chatsite-feed/data/parts/part-32.json",
+   "raw": "https://raw.githubusercontent.com/zeichi126-dot/chatsite-feed/main/data/parts/part-32.json"
   }
  ],
  "museTextUrl": "https://zeichi126-dot.github.io/chatsite-feed/muse.txt",
